@@ -1,0 +1,27 @@
+{
+  "name": "mac-keys",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Searchable macOS 27 keyboard shortcut reference browser extension for Chrome and Firefox",
+  "scripts": {
+    "prepare": "wxt prepare",
+    "dev": "wxt",
+    "dev:chrome": "wxt --browser chrome",
+    "dev:firefox": "wxt --browser firefox",
+    "build": "wxt build",
+    "build:chrome": "wxt build --browser chrome",
+    "build:firefox": "wxt build --browser firefox",
+    "zip": "wxt zip",
+    "icons": "python3 scripts/generate-icons.py",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "wxt prepare && tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.1",
+    "web-ext": "^10.8.0",
+    "wxt": "^0.21.5"
+  }
+}

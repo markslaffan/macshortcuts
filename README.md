@@ -1,0 +1,101 @@
+# Mac Keys — macOS 27 Shortcut Guide
+
+A small cross-browser extension for quickly looking up macOS 27.x keyboard shortcuts.
+
+- **Toolbar popup** with an autofocused search box and a random shortcut card every time it opens.
+- **Expand to tab** for a roomier, multi-column full reference.
+- Search by action, description, keyword, category, key symbol (`⌘`, `⇧`) or key name (`cmd`, `shift`).
+- Category filters, keyboard navigation, and one-click copy of the key combination.
+- Works **offline** — the shortcut data ships inside the extension and no network requests are made.
+- One WXT/TypeScript codebase builds for **Chrome** and **Firefox** (Manifest V3 for both).
+
+## Requirements
+
+- Node.js 20+ and npm
+- Python 3 only if you want to regenerate the icons
+
+## Getting started
+
+```bash
+npm install
+npm run dev:chrome     # Chrome/Chromium with hot reload
+npm run dev:firefox    # Firefox with hot reload (uses web-ext)
+```
+
+Other useful commands:
+
+```bash
+npm test               # Vitest: search ranking + random selection
+npm run typecheck      # tsc --noEmit (runs wxt prepare first)
+npm run build          # production build for Chrome
+npm run build:chrome   # same as above, explicit
+npm run build:firefox  # production build for Firefox
+npm run zip            # store-ready ZIPs in .output/
+npm run icons          # regenerate public/icons/*.png
+```
+
+## Loading a production build manually
+
+- **Chrome:** open `chrome://extensions`, enable *Developer mode*, choose *Load unpacked*, and select `.output/chrome-mv3/`.
+- **Firefox:** open `about:debugging#/runtime/this-firefox`, choose *Load Temporary Add-on*, and select `.output/firefox-mv3/manifest.json`.
+
+For a persistent Firefox dev install, `npm run dev:firefox` uses `web-ext run` with a temporary profile.
+
+## Project layout
+
+```
+src/
+├─ data/shortcuts.json        # curated macOS 27 dataset (202 shortcuts)
+├─ entrypoints/
+│  ├─ popup/                  # toolbar popup
+│  └─ reference/              # expand-to-tab full reference
+├─ lib/
+│  ├─ search.ts               # tokenisation, aliases, scoring
+│  ├─ random.ts               # random pick without immediate repeats
+│  ├─ storage.ts              # remembers the last random shortcut
+│  └─ ui.ts                   # shared UI for popup + reference tab
+├─ styles/app.css             # macOS-like light/dark theme
+└─ types.ts
+public/icons/                 # 16/32/48/128 px icons
+scripts/generate-icons.py     # dependency-free PNG icon generator
+tests/                        # Vitest unit tests
+```
+
+## Shortcut data
+
+The dataset in `src/data/shortcuts.json` is curated from Apple's [Mac keyboard shortcuts](https://support.apple.com/en-us/102650) reference (published 14 September 2026 for macOS 27 Golden Gate). Descriptions are condensed and rephrased rather than copied verbatim.
+
+Each record looks like:
+
+```json
+{
+  "id": "screenshot-selection",
+  "action": "Screenshot Selection",
+  "keys": ["⇧", "⌘", "4"],
+  "category": "screenshots-siri",
+  "description": "Capture a chosen portion of the screen.",
+  "keywords": ["capture", "crop", "image"],
+  "since": "27"
+}
+```
+
+- `keywords` improve search without cluttering the UI.
+- `also` records an alternate key combination shown as a small hint.
+- `since` adds a "macOS 27" / "macOS 26" badge for version-specific shortcuts.
+- Shortcuts can vary by app, keyboard layout, language, and user settings. The reference notes this too.
+
+To update for a future macOS release, edit the JSON, adjust `meta.macOS` and version badges, then run `npm test` and `npm run build`.
+
+## Privacy & permissions
+
+- `storage` — remembers only the ID of the last random shortcut so it isn't shown twice in a row.
+- `clipboardWrite` — copies a shortcut when you click a result or press Enter.
+- No host permissions, analytics, remote scripts, or data collection. Firefox's `data_collection_permissions.required` is set to `["none"]`.
+
+## Attribution
+
+Shortcut information is derived from Apple Support. This project is not affiliated with or endorsed by Apple. "Mac", "macOS", and related names are trademarks of Apple Inc.
+
+## Store packaging
+
+`npm run zip` produces one ZIP per browser in `.output/`. Before submitting, add store screenshots of the popup and full reference tab, and use a listing description based on the feature list above.
