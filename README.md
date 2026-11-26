@@ -45,7 +45,7 @@ For a persistent Firefox dev install, `npm run dev:firefox` uses `web-ext run` w
 
 ```
 src/
-├─ data/shortcuts.json        # curated macOS 27 dataset (202 shortcuts)
+├─ data/shortcuts.json        # curated macOS 27 dataset (234 shortcuts)
 ├─ entrypoints/
 │  ├─ popup/                  # toolbar popup
 │  └─ reference/              # expand-to-tab full reference
@@ -63,7 +63,18 @@ tests/                        # Vitest unit tests
 
 ## Shortcut data
 
-The dataset in `src/data/shortcuts.json` is curated from Apple's [Mac keyboard shortcuts](https://support.apple.com/en-us/102650) reference (published 14 September 2026 for macOS 27 Golden Gate). Descriptions are condensed and rephrased rather than copied verbatim.
+The dataset in `src/data/shortcuts.json` is curated from Apple's [Mac keyboard shortcuts](https://support.apple.com/en-us/102650) reference (published 14 September 2026 for macOS 27 Golden Gate), plus corroborating Apple guides and well-known reference sites. Descriptions are condensed and rephrased rather than copied verbatim.
+
+Sources used for shortcuts outside Apple's main shortcut article include:
+
+- [Apple: Take a screenshot on Mac](https://support.apple.com/en-us/102646)
+- [Apple: Human Interface Guidelines — Keyboards](https://developer.apple.com/design/human-interface-guidelines/keyboards.md)
+- [Apple: Window tiling icons & keyboard shortcuts](https://support.apple.com/guide/mac-help/mchl9674d0b0/15.0/mac/15.0)
+- [Apple: Keyboard Viewer](https://support.apple.com/guide/mac-help/mchlp1015/14.0/mac/14.0) and [Type special characters and symbols](https://support.apple.com/guide/mac-help/type-special-characters-symbols-mchlp1560/mac)
+- [jlevy/macos-shortcuts](https://github.com/jlevy/macos-shortcuts) (CC BY-SA 4.0; rephrased and attributed here)
+- [Macworld macOS cheat sheet](https://macworld.com/article/3144751/macos-cheat-sheet-mac-keyboard-shortcuts.html), [MacRumors](https://www.macrumors.com/how-to/show-hidden-files-on-a-mac/), and [OSXDaily](https://osxdaily.com/2018/02/12/show-hidden-files-mac-keyboard-shortcut)
+
+The new `symbols` category covers US-layout punctuation and symbol entry (dashes, ellipsis, smart quotes, copyright, and similar). Symbol mappings can differ on other keyboard layouts.
 
 Each record looks like:
 
@@ -75,14 +86,16 @@ Each record looks like:
   "category": "screenshots-siri",
   "description": "Capture a chosen portion of the screen.",
   "keywords": ["capture", "crop", "image"],
-  "since": "27"
+  "since": "27",
+  "sources": ["https://support.apple.com/en-us/102650"]
 }
 ```
 
 - `keywords` improve search without cluttering the UI.
 - `also` records an alternate key combination shown as a small hint.
 - `since` adds a "macOS 27" / "macOS 26" badge for version-specific shortcuts.
-- Shortcuts can vary by app, keyboard layout, language, and user settings. The reference notes this too.
+- `sources` lists URLs supporting the shortcut; `notes` records caveats such as layout or version limits.
+- Shortcuts can vary by app, keyboard layout, language, macOS version, and user settings. The reference notes this too.
 
 To update for a future macOS release, edit the JSON, adjust `meta.macOS` and version badges, then run `npm test` and `npm run build`.
 
@@ -94,7 +107,7 @@ To update for a future macOS release, edit the JSON, adjust `meta.macOS` and ver
 
 ## Attribution
 
-Shortcut information is derived from Apple Support. This project is not affiliated with or endorsed by Apple. "Mac", "macOS", and related names are trademarks of Apple Inc.
+Shortcut information is derived from the sources listed above. Material adapted from [jlevy/macos-shortcuts](https://github.com/jlevy/macos-shortcuts) is used under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) and has been rephrased. This project is not affiliated with or endorsed by Apple. "Mac", "macOS", and related names are trademarks of Apple Inc.
 
 ## Store packaging
 

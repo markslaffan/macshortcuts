@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import shortcutData from '../src/data/shortcuts.json';
 import { createShortcutSearch, tokenize } from '../src/lib/search';
 import type { ShortcutData } from '../src/types';
 
@@ -91,5 +92,36 @@ describe('createShortcutSearch', () => {
   it('filters by category', () => {
     expect(ids('', 'finder')).toEqual(['get-info']);
     expect(ids('command', 'finder')).toEqual(['get-info']);
+  });
+});
+
+const fullData = shortcutData as ShortcutData;
+const fullSearch = createShortcutSearch(fullData);
+const fullIds = (query: string) => fullSearch.search(query).map((result) => result.shortcut.id);
+
+describe('curated dataset search', () => {
+  it('finds hidden-file and tiling shortcuts by their common names', () => {
+    expect(fullIds('hidden files')).toContain('show-hidden-files');
+    expect(fullIds('dot')).toContain('show-hidden-files');
+    expect(fullIds('.')).toContain('show-hidden-files');
+    expect(fullIds('⌘⇧.')).toContain('show-hidden-files');
+    expect(fullIds('⌃⇧⌘T')).toContain('add-to-dock');
+    expect(fullIds('window tiling')).toContain('tile-left-half');
+    expect(fullIds('snap')).toContain('tile-right-half');
+  });
+
+  it('finds symbol shortcuts by glyph and by name', () => {
+    expect(fullIds('–')).toContain('en-dash');
+    expect(fullIds('en dash')).toContain('en-dash');
+    expect(fullIds('…')).toContain('ellipsis');
+    expect(fullIds('©')).toContain('copyright');
+    expect(fullIds('smart quote')).toContain('left-double-quote');
+  });
+
+  it('includes source metadata and the symbols category', () => {
+    expect(fullData.categories).toContainEqual({ id: 'symbols', label: 'Symbols & Punctuation' });
+    for (const shortcut of fullData.shortcuts) {
+      expect(shortcut.sources?.length).toBeGreaterThan(0);
+    }
   });
 });

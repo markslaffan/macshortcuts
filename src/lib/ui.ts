@@ -24,11 +24,9 @@ function element<K extends keyof HTMLElementTagNameMap>(
 
 function keycaps(keys: string[]): DocumentFragment {
   const fragment = document.createDocumentFragment();
-  keys.forEach((key, index) => {
-    if (index > 0) fragment.append(element('span', 'key-plus', '+'));
-    const kbd = element('kbd', MODIFIERS.has(key) ? 'kbd kbd-mod' : 'kbd', key);
-    fragment.append(kbd);
-  });
+  for (const key of keys) {
+    fragment.append(element('kbd', MODIFIERS.has(key) ? 'kbd kbd-mod' : 'kbd', key));
+  }
   return fragment;
 }
 

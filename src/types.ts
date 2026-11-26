@@ -5,7 +5,8 @@ export type Category =
   | 'screenshots-siri'
   | 'text'
   | 'session'
-  | 'accessibility';
+  | 'accessibility'
+  | 'symbols';
 
 export interface Shortcut {
   id: string;
@@ -19,6 +20,8 @@ export interface Shortcut {
   /** First macOS version where this shortcut or behavior is available. */
   since?: '26' | '27';
   notes?: string;
+  /** Source URLs supporting this shortcut or behavior. */
+  sources?: string[];
 }
 
 export interface CategoryInfo {
@@ -32,6 +35,7 @@ export interface ShortcutData {
     source: string;
     published: string;
     note: string;
+    sources?: string[];
   };
   categories: CategoryInfo[];
   shortcuts: Shortcut[];

@@ -88,6 +88,50 @@ const ALIASES: Record<string, string> = {
   volumeup: 'volumeup',
   'volume down': 'volumedown',
   volumedown: 'volumedown',
+  // Finder, window management, and symbol search terms.
+  dot: 'period',
+  fullstop: 'period',
+  hidden: 'hidden',
+  invisibles: 'hidden',
+  tile: 'tile',
+  tiling: 'tile',
+  tiled: 'tile',
+  snap: 'tile',
+  arrange: 'tile',
+  split: 'tile',
+  en: 'endash',
+  em: 'emdash',
+  endash: 'endash',
+  emdash: 'emdash',
+  '–': 'endash',
+  '—': 'emdash',
+  dash: 'dash',
+  dots: 'ellipsis',
+  ellipsis: 'ellipsis',
+  '…': 'ellipsis',
+  quote: 'quote',
+  quotes: 'quote',
+  smartquote: 'quote',
+  smartquotes: 'quote',
+  '“': 'quote',
+  '”': 'quote',
+  '‘': 'quote',
+  '’': 'quote',
+  copyright: 'copyright',
+  '©': 'copyright',
+  registered: 'registered',
+  '®': 'registered',
+  trademark: 'trademark',
+  '™': 'trademark',
+  degree: 'degree',
+  '°': 'degree',
+  section: 'section',
+  '§': 'section',
+  paragraph: 'paragraph',
+  pilcrow: 'paragraph',
+  '¶': 'paragraph',
+  bullet: 'bullet',
+  '•': 'bullet',
 };
 
 export function normalizeToken(raw: string): string {
@@ -95,9 +139,12 @@ export function normalizeToken(raw: string): string {
   return ALIASES[token] ?? token;
 }
 
+const SYMBOL_CHARS = /([⌘⌥⌃⇧⌫⏎⎋⇥⏻↑↓←→.,;:()\[\]\/\\\-–—…“”‘’©®™°§¶•])/gu;
+
 export function tokenize(input: string): string[] {
   return input
-    .split(/[^\p{L}\p{N}⌘⌥⌃⇧⌫⏎⎋⇥⏻↑↓←→]+/u)
+    .replace(SYMBOL_CHARS, ' $1 ')
+    .split(/\s+/u)
     .map(normalizeToken)
     .filter(Boolean);
 }
@@ -124,17 +171,22 @@ function uniqueTokens(values: string[]): string[] {
   return [...new Set(values.flatMap(tokenize))];
 }
 
+/** Remove prose punctuation so a full stop never looks like the period key. */
+function cleanProse(value: string): string {
+  return value.replace(/[.,;:()\[\]\/\\\-–—…“”‘’©®™°§¶•]/gu, ' ');
+}
+
 function buildDoc(shortcut: Shortcut, categoryLabel: string): SearchDoc {
   const keys = shortcut.keys.join(' ');
   return {
     shortcut,
     action: shortcut.action.toLowerCase(),
-    actionTokens: uniqueTokens([shortcut.action]),
+    actionTokens: uniqueTokens([cleanProse(shortcut.action)]),
     keywordTokens: uniqueTokens(shortcut.keywords ?? []),
     keyTokens: uniqueTokens([keys, shortcut.also ?? '']),
     keyText: `${keys} ${shortcut.also ?? ''}`.toLowerCase(),
     description: shortcut.description.toLowerCase(),
-    descriptionTokens: uniqueTokens([shortcut.description]),
+    descriptionTokens: uniqueTokens([cleanProse(shortcut.description)]),
     categoryToken: normalizeToken(shortcut.category),
     categoryLabel: categoryLabel.toLowerCase(),
   };
