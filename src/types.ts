@@ -1,3 +1,5 @@
+export type KeyboardLayout = 'mac' | 'windows';
+
 export type Category =
   | 'common'
   | 'finder'
@@ -14,6 +16,8 @@ export interface Shortcut {
   keys: string[];
   category: Category;
   description: string;
+  /** Where the shortcut applies, such as Finder, Text fields, or System-wide. */
+  context: string;
   keywords?: string[];
   /** Alternate key combination shown as a small hint. */
   also?: string;

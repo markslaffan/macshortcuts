@@ -66,7 +66,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Accessibility"
     },
     {
       "id": "add-to-dock",
@@ -85,7 +86,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder / Dock"
     },
     {
       "id": "add-to-sidebar",
@@ -102,7 +104,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "airdrop",
@@ -120,7 +123,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "align-center",
@@ -137,7 +141,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "align-left",
@@ -153,7 +158,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "align-right",
@@ -169,7 +175,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "app-settings",
@@ -186,7 +193,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "app-toolbar",
@@ -203,7 +211,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "app-windows",
@@ -220,7 +229,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System"
     },
     {
       "id": "apps-launchpad",
@@ -239,7 +249,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System-wide"
     },
     {
       "id": "bold",
@@ -256,7 +267,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "bullet",
@@ -278,7 +290,8 @@
         "https://support.apple.com/guide/mac-help/mchlp1015/14.0/mac/14.0",
         "https://support.apple.com/guide/mac-help/type-special-characters-symbols-mchlp1560/mac"
       ],
-      "notes": "Mappings shown for the US keyboard layout; other layouts can differ."
+      "notes": "Mappings shown for the US keyboard layout; other layouts can differ.",
+      "context": "US keyboard layout"
     },
     {
       "id": "center-cursor",
@@ -295,7 +308,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "character-viewer",
@@ -315,7 +329,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System-wide"
     },
     {
       "id": "character-viewer-fn",
@@ -332,7 +347,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System-wide"
     },
     {
       "id": "close-all-windows",
@@ -349,7 +365,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "close-window",
@@ -365,7 +382,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "collapse-folder",
@@ -381,7 +399,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "column-view",
@@ -397,7 +416,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "command-click-title",
@@ -414,7 +434,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "command-double-click",
@@ -430,7 +451,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "command-drag",
@@ -447,7 +469,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "computer-window",
@@ -464,7 +487,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "connect-to-server",
@@ -482,7 +506,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "control-center",
@@ -499,7 +524,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System"
     },
     {
       "id": "copy",
@@ -517,7 +543,8 @@
         "https://support.apple.com/en-us/102650",
         "https://github.com/jlevy/macos-shortcuts",
         "https://macworld.com/article/3144751/macos-cheat-sheet-mac-keyboard-shortcuts.html"
-      ]
+      ],
+      "context": "System-wide"
     },
     {
       "id": "copy-full-screen-screenshot",
@@ -538,7 +565,8 @@
       "sources": [
         "https://support.apple.com/en-us/102646",
         "https://developer.apple.com/design/human-interface-guidelines/keyboards.md"
-      ]
+      ],
+      "context": "Screenshots"
     },
     {
       "id": "copy-selection-screenshot",
@@ -560,7 +588,8 @@
       "sources": [
         "https://support.apple.com/en-us/102646",
         "https://developer.apple.com/design/human-interface-guidelines/keyboards.md"
-      ]
+      ],
+      "context": "Screenshots"
     },
     {
       "id": "copy-style",
@@ -578,7 +607,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "copy-window-screenshot",
@@ -600,7 +630,8 @@
       "sources": [
         "https://support.apple.com/en-us/102646",
         "https://developer.apple.com/design/human-interface-guidelines/keyboards.md"
-      ]
+      ],
+      "context": "Screenshots"
     },
     {
       "id": "copyright",
@@ -621,7 +652,8 @@
         "https://support.apple.com/guide/mac-help/mchlp1015/14.0/mac/14.0",
         "https://support.apple.com/guide/mac-help/type-special-characters-symbols-mchlp1560/mac"
       ],
-      "notes": "Mappings shown for the US keyboard layout; other layouts can differ."
+      "notes": "Mappings shown for the US keyboard layout; other layouts can differ.",
+      "context": "US keyboard layout"
     },
     {
       "id": "ctrl-char-back",
@@ -638,7 +670,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "ctrl-char-forward",
@@ -655,7 +688,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "ctrl-line-end",
@@ -672,7 +706,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "ctrl-line-next",
@@ -689,7 +724,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "ctrl-line-previous",
@@ -706,7 +742,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "ctrl-line-start",
@@ -723,7 +760,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "cut",
@@ -742,7 +780,8 @@
         "https://support.apple.com/en-us/102650",
         "https://github.com/jlevy/macos-shortcuts",
         "https://macworld.com/article/3144751/macos-cheat-sheet-mac-keyboard-shortcuts.html"
-      ]
+      ],
+      "context": "System-wide"
     },
     {
       "id": "decrease-size",
@@ -760,7 +799,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "definition",
@@ -778,7 +818,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "degree",
@@ -800,7 +841,8 @@
         "https://support.apple.com/guide/mac-help/mchlp1015/14.0/mac/14.0",
         "https://support.apple.com/guide/mac-help/type-special-characters-symbols-mchlp1560/mac"
       ],
-      "notes": "Mappings shown for the US keyboard layout; other layouts can differ."
+      "notes": "Mappings shown for the US keyboard layout; other layouts can differ.",
+      "context": "US keyboard layout"
     },
     {
       "id": "delete-char-left",
@@ -817,7 +859,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "delete-char-right",
@@ -834,7 +877,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "delete-word-left",
@@ -851,7 +895,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "desktop-folder",
@@ -868,7 +913,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "desktop-in-dialog",
@@ -885,7 +931,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Open/Save dialogs"
     },
     {
       "id": "dictation",
@@ -902,7 +949,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System"
     },
     {
       "id": "display-settings",
@@ -919,7 +967,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System"
     },
     {
       "id": "displays-sleep",
@@ -937,7 +986,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Power & session"
     },
     {
       "id": "doc-end",
@@ -953,7 +1003,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "doc-start",
@@ -970,7 +1021,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "dock-magnification",
@@ -987,7 +1039,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "documents-folder",
@@ -1004,7 +1057,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "downloads-folder",
@@ -1021,7 +1075,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "duplicate",
@@ -1037,7 +1092,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "eject",
@@ -1054,7 +1110,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "ellipsis",
@@ -1075,7 +1132,8 @@
         "https://support.apple.com/guide/mac-help/mchlp1015/14.0/mac/14.0",
         "https://support.apple.com/guide/mac-help/type-special-characters-symbols-mchlp1560/mac"
       ],
-      "notes": "Mappings shown for the US keyboard layout; other layouts can differ."
+      "notes": "Mappings shown for the US keyboard layout; other layouts can differ.",
+      "context": "US keyboard layout"
     },
     {
       "id": "em-dash",
@@ -1097,7 +1155,8 @@
         "https://support.apple.com/guide/mac-help/mchlp1015/14.0/mac/14.0",
         "https://support.apple.com/guide/mac-help/type-special-characters-symbols-mchlp1560/mac"
       ],
-      "notes": "Mappings shown for the US keyboard layout; other layouts can differ."
+      "notes": "Mappings shown for the US keyboard layout; other layouts can differ.",
+      "context": "US keyboard layout"
     },
     {
       "id": "empty-trash",
@@ -1115,7 +1174,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "empty-trash-no-confirm",
@@ -1134,7 +1194,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "en-dash",
@@ -1155,7 +1216,8 @@
         "https://support.apple.com/guide/mac-help/mchlp1015/14.0/mac/14.0",
         "https://support.apple.com/guide/mac-help/type-special-characters-symbols-mchlp1560/mac"
       ],
-      "notes": "Mappings shown for the US keyboard layout; other layouts can differ."
+      "notes": "Mappings shown for the US keyboard layout; other layouts can differ.",
+      "context": "US keyboard layout"
     },
     {
       "id": "expand-folder",
@@ -1171,7 +1233,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "external-brightness",
@@ -1188,7 +1251,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System"
     },
     {
       "id": "find",
@@ -1206,7 +1270,8 @@
         "https://support.apple.com/en-us/102650",
         "https://github.com/jlevy/macos-shortcuts",
         "https://macworld.com/article/3144751/macos-cheat-sheet-mac-keyboard-shortcuts.html"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "find-again",
@@ -1223,7 +1288,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "find-misspellings",
@@ -1240,7 +1306,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "find-previous",
@@ -1258,7 +1325,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "finder-tab-bar",
@@ -1275,7 +1343,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "finder-tab-bar-single",
@@ -1291,7 +1360,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "finder-toolbar",
@@ -1308,7 +1378,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "fine-brightness",
@@ -1326,7 +1397,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System"
     },
     {
       "id": "fine-keyboard-brightness",
@@ -1344,7 +1416,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System"
     },
     {
       "id": "fine-volume",
@@ -1362,7 +1435,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System"
     },
     {
       "id": "focus-dock",
@@ -1380,7 +1454,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Accessibility"
     },
     {
       "id": "focus-drawer",
@@ -1398,7 +1473,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Accessibility"
     },
     {
       "id": "focus-floating-window",
@@ -1415,7 +1491,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Accessibility"
     },
     {
       "id": "focus-menu-bar",
@@ -1433,7 +1510,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Accessibility"
     },
     {
       "id": "focus-previous-panel",
@@ -1450,7 +1528,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Accessibility"
     },
     {
       "id": "focus-status-menu",
@@ -1468,7 +1547,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Accessibility"
     },
     {
       "id": "focus-toolbar",
@@ -1485,7 +1565,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Accessibility"
     },
     {
       "id": "focus-window",
@@ -1502,7 +1583,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Accessibility"
     },
     {
       "id": "folder-new",
@@ -1520,7 +1602,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "folder-new-selection",
@@ -1538,7 +1621,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "fonts-window",
@@ -1555,7 +1639,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "force-quit",
@@ -1574,7 +1659,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System-wide"
     },
     {
       "id": "force-restart",
@@ -1592,7 +1678,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Power & session"
     },
     {
       "id": "forward-delete",
@@ -1608,7 +1695,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "full-screen",
@@ -1625,7 +1713,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "gallery-view",
@@ -1642,7 +1731,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "get-info",
@@ -1659,7 +1749,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "go-end",
@@ -1675,7 +1766,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "go-home",
@@ -1692,7 +1784,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "go-to-folder",
@@ -1710,7 +1803,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "go-to-search-field",
@@ -1728,7 +1822,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "help",
@@ -1746,7 +1841,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "hide-app",
@@ -1762,7 +1858,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "hide-other-apps",
@@ -1780,7 +1877,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System-wide"
     },
     {
       "id": "home-folder",
@@ -1798,7 +1896,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "icloud-drive",
@@ -1816,7 +1915,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "icon-view",
@@ -1833,7 +1933,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "increase-contrast",
@@ -1852,7 +1953,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Accessibility"
     },
     {
       "id": "increase-size",
@@ -1871,7 +1973,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "input-source-next",
@@ -1889,7 +1992,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System"
     },
     {
       "id": "input-source-previous",
@@ -1906,7 +2010,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System"
     },
     {
       "id": "insert-newline",
@@ -1923,7 +2028,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "inspector",
@@ -1941,7 +2047,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "invert-colors",
@@ -1960,7 +2067,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Accessibility"
     },
     {
       "id": "italic",
@@ -1977,7 +2085,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "keyboard-settings",
@@ -1994,7 +2103,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System"
     },
     {
       "id": "kill-to-end-paragraph",
@@ -2011,7 +2121,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "left-double-quote",
@@ -2033,7 +2144,8 @@
         "https://support.apple.com/guide/mac-help/mchlp1015/14.0/mac/14.0",
         "https://support.apple.com/guide/mac-help/type-special-characters-symbols-mchlp1560/mac"
       ],
-      "notes": "Mappings shown for the US keyboard layout; other layouts can differ."
+      "notes": "Mappings shown for the US keyboard layout; other layouts can differ.",
+      "context": "US keyboard layout"
     },
     {
       "id": "left-single-quote",
@@ -2056,7 +2168,8 @@
         "https://support.apple.com/guide/mac-help/mchlp1015/14.0/mac/14.0",
         "https://support.apple.com/guide/mac-help/type-special-characters-symbols-mchlp1560/mac"
       ],
-      "notes": "Mappings shown for the US keyboard layout; other layouts can differ."
+      "notes": "Mappings shown for the US keyboard layout; other layouts can differ.",
+      "context": "US keyboard layout"
     },
     {
       "id": "line-end",
@@ -2072,7 +2185,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "line-start",
@@ -2089,7 +2203,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "link",
@@ -2106,7 +2221,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "list-view",
@@ -2122,7 +2238,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "lock-screen",
@@ -2140,7 +2257,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Power & session"
     },
     {
       "id": "log-out",
@@ -2158,7 +2276,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Power & session"
     },
     {
       "id": "log-out-now",
@@ -2177,7 +2296,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Power & session"
     },
     {
       "id": "make-alias",
@@ -2195,7 +2315,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "minimize-all-windows",
@@ -2212,7 +2333,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "minimize-window",
@@ -2228,7 +2350,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "mirror-displays",
@@ -2245,7 +2368,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System"
     },
     {
       "id": "mission-control",
@@ -2262,7 +2386,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System-wide"
     },
     {
       "id": "mission-control-settings",
@@ -2279,7 +2404,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System"
     },
     {
       "id": "move-from-clipboard",
@@ -2297,7 +2423,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "move-to-beginning-of-paragraph",
@@ -2318,7 +2445,8 @@
         "https://support.apple.com/guide/pages/shortcuts-for-pages/tan3606a3c80/mac",
         "https://www.howtogeek.com/118442/how-to-use-keyboard-shortcuts-to-navigate-text-in-os-x/",
         "https://www.applevis.com/guides/general-keyboard-shortcut-commands-macos"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "move-to-end-of-paragraph",
@@ -2339,7 +2467,8 @@
         "https://support.apple.com/guide/pages/shortcuts-for-pages/tan3606a3c80/mac",
         "https://www.howtogeek.com/118442/how-to-use-keyboard-shortcuts-to-navigate-text-in-os-x/",
         "https://www.applevis.com/guides/general-keyboard-shortcut-commands-macos"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "move-to-trash",
@@ -2356,7 +2485,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "multi-select",
@@ -2373,7 +2503,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "network-window",
@@ -2391,7 +2522,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "new-finder-window",
@@ -2407,7 +2539,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "new-smart-folder",
@@ -2425,7 +2558,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "new-tab",
@@ -2441,7 +2575,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "next-control",
@@ -2458,7 +2593,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Accessibility"
     },
     {
       "id": "next-control-text",
@@ -2474,7 +2610,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Accessibility"
     },
     {
       "id": "next-folder",
@@ -2491,7 +2628,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "notification-center",
@@ -2507,7 +2645,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System"
     },
     {
       "id": "open",
@@ -2523,7 +2662,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "open-applications-folder",
@@ -2545,7 +2685,8 @@
         "https://macworld.com/article/3144751/macos-cheat-sheet-mac-keyboard-shortcuts.html",
         "https://www.macobserver.com/tips/how-to/mac-applications-folder-shortcut/",
         "https://discussions.apple.com/thread/256102910"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "open-selected",
@@ -2561,7 +2702,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "option-command-drag",
@@ -2579,7 +2721,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "option-disclosure",
@@ -2596,7 +2739,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "option-double-click",
@@ -2612,7 +2756,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "option-drag",
@@ -2629,7 +2774,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "page-down",
@@ -2645,7 +2791,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "page-setup",
@@ -2662,7 +2809,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "page-up",
@@ -2678,7 +2826,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "paragraph",
@@ -2699,7 +2848,8 @@
         "https://support.apple.com/guide/mac-help/mchlp1015/14.0/mac/14.0",
         "https://support.apple.com/guide/mac-help/type-special-characters-symbols-mchlp1560/mac"
       ],
-      "notes": "Mappings shown for the US keyboard layout; other layouts can differ."
+      "notes": "Mappings shown for the US keyboard layout; other layouts can differ.",
+      "context": "US keyboard layout"
     },
     {
       "id": "parent-folder",
@@ -2716,7 +2866,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "parent-folder-new-window",
@@ -2734,7 +2885,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "paste",
@@ -2752,7 +2904,8 @@
         "https://support.apple.com/en-us/102650",
         "https://github.com/jlevy/macos-shortcuts",
         "https://macworld.com/article/3144751/macos-cheat-sheet-mac-keyboard-shortcuts.html"
-      ]
+      ],
+      "context": "System-wide"
     },
     {
       "id": "paste-match-style",
@@ -2771,7 +2924,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "paste-style",
@@ -2789,7 +2943,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "path-bar",
@@ -2806,7 +2961,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "power-button",
@@ -2823,7 +2979,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Power & session"
     },
     {
       "id": "preview-pane",
@@ -2840,7 +2997,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "previous-folder",
@@ -2857,7 +3015,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "previous-grouping",
@@ -2874,7 +3033,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Accessibility"
     },
     {
       "id": "previous-window",
@@ -2892,7 +3052,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Accessibility"
     },
     {
       "id": "print",
@@ -2908,7 +3069,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "quick-look-preview",
@@ -2925,7 +3087,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "quick-look-slideshow",
@@ -2943,7 +3106,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "quick-look-space",
@@ -2959,7 +3123,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder / supported apps"
     },
     {
       "id": "quick-note",
@@ -2975,7 +3140,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System-wide"
     },
     {
       "id": "quit-app",
@@ -2992,7 +3158,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "recents",
@@ -3010,7 +3177,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "redo",
@@ -3029,7 +3197,8 @@
         "https://support.apple.com/en-us/102650",
         "https://github.com/jlevy/macos-shortcuts",
         "https://macworld.com/article/3144751/macos-cheat-sheet-mac-keyboard-shortcuts.html"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "reduce-contrast",
@@ -3048,7 +3217,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Accessibility"
     },
     {
       "id": "registered",
@@ -3069,7 +3239,8 @@
         "https://support.apple.com/guide/mac-help/mchlp1015/14.0/mac/14.0",
         "https://support.apple.com/guide/mac-help/type-special-characters-symbols-mchlp1560/mac"
       ],
-      "notes": "Mappings shown for the US keyboard layout; other layouts can differ."
+      "notes": "Mappings shown for the US keyboard layout; other layouts can differ.",
+      "context": "US keyboard layout"
     },
     {
       "id": "restart-dialog",
@@ -3086,7 +3257,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Power & session"
     },
     {
       "id": "restore-window-size",
@@ -3110,7 +3282,8 @@
         "https://support.apple.com/guide/mac-help/mchl9674d0b0/15.0/mac/15.0",
         "https://support.apple.com/guide/mac-help/tile-app-windows-mchlef287e5d/15.0/mac/15.0"
       ],
-      "notes": "Window tiling is available in macOS Sequoia 15 or later."
+      "notes": "Window tiling is available in macOS Sequoia 15 or later.",
+      "context": "System"
     },
     {
       "id": "right-double-quote",
@@ -3133,7 +3306,8 @@
         "https://support.apple.com/guide/mac-help/mchlp1015/14.0/mac/14.0",
         "https://support.apple.com/guide/mac-help/type-special-characters-symbols-mchlp1560/mac"
       ],
-      "notes": "Mappings shown for the US keyboard layout; other layouts can differ."
+      "notes": "Mappings shown for the US keyboard layout; other layouts can differ.",
+      "context": "US keyboard layout"
     },
     {
       "id": "right-single-quote",
@@ -3157,7 +3331,8 @@
         "https://support.apple.com/guide/mac-help/mchlp1015/14.0/mac/14.0",
         "https://support.apple.com/guide/mac-help/type-special-characters-symbols-mchlp1560/mac"
       ],
-      "notes": "Mappings shown for the US keyboard layout; other layouts can differ."
+      "notes": "Mappings shown for the US keyboard layout; other layouts can differ.",
+      "context": "US keyboard layout"
     },
     {
       "id": "save",
@@ -3173,7 +3348,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "save-as",
@@ -3190,7 +3366,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "screenshot-full",
@@ -3209,7 +3386,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Screenshots"
     },
     {
       "id": "screenshot-selection",
@@ -3228,7 +3406,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Screenshots"
     },
     {
       "id": "screenshot-toolbar",
@@ -3247,7 +3426,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Screenshots"
     },
     {
       "id": "section",
@@ -3267,7 +3447,8 @@
         "https://support.apple.com/guide/mac-help/mchlp1015/14.0/mac/14.0",
         "https://support.apple.com/guide/mac-help/type-special-characters-symbols-mchlp1560/mac"
       ],
-      "notes": "Mappings shown for the US keyboard layout; other layouts can differ."
+      "notes": "Mappings shown for the US keyboard layout; other layouts can differ.",
+      "context": "US keyboard layout"
     },
     {
       "id": "select-all",
@@ -3285,7 +3466,8 @@
         "https://support.apple.com/en-us/102650",
         "https://github.com/jlevy/macos-shortcuts",
         "https://macworld.com/article/3144751/macos-cheat-sheet-mac-keyboard-shortcuts.html"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "select-doc-end",
@@ -3302,7 +3484,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "select-doc-start",
@@ -3319,7 +3502,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "select-down",
@@ -3335,7 +3519,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "select-left",
@@ -3351,7 +3536,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "select-line-end",
@@ -3368,7 +3554,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "select-line-start",
@@ -3385,7 +3572,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "select-paragraph-down",
@@ -3403,7 +3591,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "select-paragraph-up",
@@ -3421,7 +3610,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "select-right",
@@ -3437,7 +3627,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "select-up",
@@ -3453,7 +3644,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "select-word-left",
@@ -3471,7 +3663,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "select-word-right",
@@ -3489,7 +3682,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "show-desktop",
@@ -3507,7 +3701,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System-wide"
     },
     {
       "id": "show-hidden-files",
@@ -3531,7 +3726,8 @@
         "https://www.macrumors.com/how-to/show-hidden-files-on-a-mac/",
         "https://osxdaily.com/2018/02/12/show-hidden-files-mac-keyboard-shortcut"
       ],
-      "notes": "Works in Finder windows and many file dialogs, but not when the Desktop itself has focus."
+      "notes": "Works in Finder windows and many file dialogs, but not when the Desktop itself has focus.",
+      "context": "Finder"
     },
     {
       "id": "show-original",
@@ -3549,7 +3745,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "shut-down",
@@ -3568,7 +3765,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Power & session"
     },
     {
       "id": "sidebar",
@@ -3585,7 +3783,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "siri-selection",
@@ -3605,7 +3804,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Siri"
     },
     {
       "id": "siri-window",
@@ -3625,7 +3825,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Siri"
     },
     {
       "id": "skip-confirmation",
@@ -3642,7 +3843,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Power & session"
     },
     {
       "id": "sleep",
@@ -3660,7 +3862,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Power & session"
     },
     {
       "id": "sound-settings",
@@ -3677,7 +3880,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System"
     },
     {
       "id": "spelling-grammar",
@@ -3695,7 +3899,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "spotlight",
@@ -3712,7 +3917,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System-wide"
     },
     {
       "id": "spotlight-finder",
@@ -3730,7 +3936,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "status-bar",
@@ -3746,7 +3953,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "switch-apps",
@@ -3764,7 +3972,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System-wide"
     },
     {
       "id": "switch-apps-previous",
@@ -3783,7 +3992,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System-wide"
     },
     {
       "id": "switch-windows",
@@ -3800,7 +4010,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "tab-focus-mode",
@@ -3818,7 +4029,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Accessibility"
     },
     {
       "id": "tile-bottom-half",
@@ -3842,7 +4054,8 @@
         "https://support.apple.com/guide/mac-help/mchl9674d0b0/15.0/mac/15.0",
         "https://support.apple.com/guide/mac-help/tile-app-windows-mchlef287e5d/15.0/mac/15.0"
       ],
-      "notes": "Window tiling is available in macOS Sequoia 15 or later."
+      "notes": "Window tiling is available in macOS Sequoia 15 or later.",
+      "context": "System"
     },
     {
       "id": "tile-center-window",
@@ -3866,7 +4079,8 @@
         "https://support.apple.com/guide/mac-help/mchl9674d0b0/15.0/mac/15.0",
         "https://support.apple.com/guide/mac-help/tile-app-windows-mchlef287e5d/15.0/mac/15.0"
       ],
-      "notes": "Window tiling is available in macOS Sequoia 15 or later."
+      "notes": "Window tiling is available in macOS Sequoia 15 or later.",
+      "context": "System"
     },
     {
       "id": "tile-fill-screen",
@@ -3890,7 +4104,8 @@
         "https://support.apple.com/guide/mac-help/mchl9674d0b0/15.0/mac/15.0",
         "https://support.apple.com/guide/mac-help/tile-app-windows-mchlef287e5d/15.0/mac/15.0"
       ],
-      "notes": "Window tiling is available in macOS Sequoia 15 or later."
+      "notes": "Window tiling is available in macOS Sequoia 15 or later.",
+      "context": "System"
     },
     {
       "id": "tile-left-half",
@@ -3914,7 +4129,8 @@
         "https://support.apple.com/guide/mac-help/mchl9674d0b0/15.0/mac/15.0",
         "https://support.apple.com/guide/mac-help/tile-app-windows-mchlef287e5d/15.0/mac/15.0"
       ],
-      "notes": "Window tiling is available in macOS Sequoia 15 or later."
+      "notes": "Window tiling is available in macOS Sequoia 15 or later.",
+      "context": "System"
     },
     {
       "id": "tile-right-half",
@@ -3938,7 +4154,8 @@
         "https://support.apple.com/guide/mac-help/mchl9674d0b0/15.0/mac/15.0",
         "https://support.apple.com/guide/mac-help/tile-app-windows-mchlef287e5d/15.0/mac/15.0"
       ],
-      "notes": "Window tiling is available in macOS Sequoia 15 or later."
+      "notes": "Window tiling is available in macOS Sequoia 15 or later.",
+      "context": "System"
     },
     {
       "id": "tile-three-windows",
@@ -3964,7 +4181,8 @@
         "https://support.apple.com/guide/mac-help/mchl9674d0b0/15.0/mac/15.0",
         "https://support.apple.com/guide/mac-help/tile-app-windows-mchlef287e5d/15.0/mac/15.0"
       ],
-      "notes": "Window tiling is available in macOS Sequoia 15 or later."
+      "notes": "Window tiling is available in macOS Sequoia 15 or later.",
+      "context": "System"
     },
     {
       "id": "tile-top-half",
@@ -3988,7 +4206,8 @@
         "https://support.apple.com/guide/mac-help/mchl9674d0b0/15.0/mac/15.0",
         "https://support.apple.com/guide/mac-help/tile-app-windows-mchlef287e5d/15.0/mac/15.0"
       ],
-      "notes": "Window tiling is available in macOS Sequoia 15 or later."
+      "notes": "Window tiling is available in macOS Sequoia 15 or later.",
+      "context": "System"
     },
     {
       "id": "tile-two-windows-left-right",
@@ -4013,7 +4232,8 @@
         "https://support.apple.com/guide/mac-help/mchl9674d0b0/15.0/mac/15.0",
         "https://support.apple.com/guide/mac-help/tile-app-windows-mchlef287e5d/15.0/mac/15.0"
       ],
-      "notes": "Window tiling is available in macOS Sequoia 15 or later."
+      "notes": "Window tiling is available in macOS Sequoia 15 or later.",
+      "context": "System"
     },
     {
       "id": "tile-two-windows-top-bottom",
@@ -4038,7 +4258,8 @@
         "https://support.apple.com/guide/mac-help/mchl9674d0b0/15.0/mac/15.0",
         "https://support.apple.com/guide/mac-help/tile-app-windows-mchlef287e5d/15.0/mac/15.0"
       ],
-      "notes": "Window tiling is available in macOS Sequoia 15 or later."
+      "notes": "Window tiling is available in macOS Sequoia 15 or later.",
+      "context": "System"
     },
     {
       "id": "toggle-dock",
@@ -4055,7 +4276,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System-wide"
     },
     {
       "id": "toggle-dock-fn",
@@ -4071,7 +4293,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "System-wide"
     },
     {
       "id": "trademark",
@@ -4092,7 +4315,8 @@
         "https://support.apple.com/guide/mac-help/mchlp1015/14.0/mac/14.0",
         "https://support.apple.com/guide/mac-help/type-special-characters-symbols-mchlp1560/mac"
       ],
-      "notes": "Mappings shown for the US keyboard layout; other layouts can differ."
+      "notes": "Mappings shown for the US keyboard layout; other layouts can differ.",
+      "context": "US keyboard layout"
     },
     {
       "id": "transpose-chars",
@@ -4109,7 +4333,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "type-to-siri",
@@ -4126,7 +4351,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Siri"
     },
     {
       "id": "underline",
@@ -4142,7 +4368,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "undo",
@@ -4160,7 +4387,8 @@
         "https://support.apple.com/en-us/102650",
         "https://github.com/jlevy/macos-shortcuts",
         "https://macworld.com/article/3144751/macos-cheat-sheet-mac-keyboard-shortcuts.html"
-      ]
+      ],
+      "context": "Front app"
     },
     {
       "id": "use-selection-for-find",
@@ -4181,7 +4409,8 @@
         "https://developer.apple.com/design/human-interface-guidelines/keyboards.md",
         "https://github.com/jlevy/macos-shortcuts"
       ],
-      "notes": "After using this command, ⌘G and ⇧⌘G jump to the next and previous matches."
+      "notes": "After using this command, ⌘G and ⇧⌘G jump to the next and previous matches.",
+      "context": "Text fields"
     },
     {
       "id": "utilities-folder",
@@ -4198,7 +4427,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "view-options",
@@ -4215,7 +4445,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Finder"
     },
     {
       "id": "word-next",
@@ -4232,7 +4463,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "word-previous",
@@ -4249,7 +4481,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     },
     {
       "id": "yank",
@@ -4266,7 +4499,8 @@
       ],
       "sources": [
         "https://support.apple.com/en-us/102650"
-      ]
+      ],
+      "context": "Text fields"
     }
   ]
 }

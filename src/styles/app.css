@@ -81,6 +81,45 @@ body:has(.app.reference) {
   gap: 10px;
 }
 
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: 0 0 auto;
+}
+
+.keyboard-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 1px;
+  padding: 2px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--solid);
+}
+
+.layout-btn {
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 5px 7px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.layout-btn:hover {
+  color: var(--text);
+}
+
+.layout-btn.is-active {
+  background: var(--accent);
+  color: #fff;
+}
+
 .brand {
   display: flex;
   align-items: center;
@@ -240,6 +279,14 @@ body:has(.app.reference) {
   box-shadow: 0 0 0 3px var(--accent-soft);
 }
 
+.search-wrap input::-webkit-search-cancel-button,
+.search-wrap input::-webkit-search-decoration,
+.search-wrap input::-moz-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+  display: none;
+}
+
 .search-glyph {
   position: absolute;
   left: 12px;
@@ -278,8 +325,12 @@ body:has(.app.reference) {
 
 .chips {
   display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+  min-height: 28px;
   gap: 6px;
   overflow-x: auto;
+  overflow-y: hidden;
   scrollbar-width: none;
   padding-bottom: 1px;
 }
@@ -418,6 +469,11 @@ body:has(.app.reference) {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+.context-label {
+  color: var(--accent);
+  font-weight: 700;
 }
 
 .badge {

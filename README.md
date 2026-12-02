@@ -4,7 +4,9 @@ A small cross-browser extension for quickly looking up macOS 27.x keyboard short
 
 - **Toolbar popup** with an autofocused search box and a random shortcut card every time it opens.
 - **Expand to tab** for a roomier, multi-column full reference.
-- Search by action, description, keyword, category, key symbol (`⌘`, `⇧`) or key name (`cmd`, `shift`).
+- Search by action, description, app context, keyword, category, key symbol (`⌘`, `⇧`) or key name (`cmd`, `shift`).
+- Every result shows where it applies, such as **Finder**, **Text fields**, or **System-wide**.
+- A **Mac / Windows** toggle relabels `⌘` as `Win`, `⌥` as `Alt`, and similar, for Windows keyboards used with a Mac.
 - Category filters, keyboard navigation, and one-click copy of the key combination.
 - Works **offline** — the shortcut data ships inside the extension and no network requests are made.
 - One WXT/TypeScript codebase builds for **Chrome** and **Firefox** (Manifest V3 for both).
@@ -51,8 +53,9 @@ src/
 │  └─ reference/              # expand-to-tab full reference
 ├─ lib/
 │  ├─ search.ts               # tokenisation, aliases, scoring
+│  ├─ keyboard.ts             # Mac/Windows key label mapping
 │  ├─ random.ts               # random pick without immediate repeats
-│  ├─ storage.ts              # remembers the last random shortcut
+│  ├─ storage.ts              # remembers last random shortcut + keyboard mode
 │  └─ ui.ts                   # shared UI for popup + reference tab
 ├─ styles/app.css             # macOS-like light/dark theme
 └─ types.ts
@@ -85,12 +88,14 @@ Each record looks like:
   "keys": ["⇧", "⌘", "4"],
   "category": "screenshots-siri",
   "description": "Capture a chosen portion of the screen.",
+  "context": "Screenshots",
   "keywords": ["capture", "crop", "image"],
   "since": "27",
   "sources": ["https://support.apple.com/en-us/102650"]
 }
 ```
 
+- `context` says where the shortcut applies, such as `Finder`, `Text fields`, or `System-wide`; it is searchable and shown inline in results.
 - `keywords` improve search without cluttering the UI.
 - `also` records an alternate key combination shown as a small hint.
 - `since` adds a "macOS 27" / "macOS 26" badge for version-specific shortcuts.
@@ -101,7 +106,7 @@ To update for a future macOS release, edit the JSON, adjust `meta.macOS` and ver
 
 ## Privacy & permissions
 
-- `storage` — remembers only the ID of the last random shortcut so it isn't shown twice in a row.
+- `storage` — remembers the last random shortcut so it isn't shown twice in a row, plus the Mac/Windows keyboard-label preference.
 - `clipboardWrite` — copies a shortcut when you click a result or press Enter.
 - No host permissions, analytics, remote scripts, or data collection. Firefox's `data_collection_permissions.required` is set to `["none"]`.
 

@@ -3,8 +3,12 @@ import type { Category, Shortcut, ShortcutData } from '../types';
 /** Map the many ways of writing a key to one canonical search word. */
 const ALIASES: Record<string, string> = {
   '⌘': 'command',
+  '⊞': 'command',
   cmd: 'command',
   command: 'command',
+  win: 'command',
+  windows: 'command',
+  super: 'command',
   '⌥': 'option',
   alt: 'option',
   option: 'option',
@@ -23,6 +27,8 @@ const ALIASES: Record<string, string> = {
   '⏎': 'return',
   enter: 'return',
   return: 'return',
+  '⏻': 'power',
+  power: 'power',
   '⎋': 'escape',
   esc: 'escape',
   escape: 'escape',
@@ -158,6 +164,8 @@ interface SearchDoc {
   keyText: string;
   description: string;
   descriptionTokens: string[];
+  context: string;
+  contextTokens: string[];
   categoryToken: string;
   categoryLabel: string;
 }
@@ -187,6 +195,8 @@ function buildDoc(shortcut: Shortcut, categoryLabel: string): SearchDoc {
     keyText: `${keys} ${shortcut.also ?? ''}`.toLowerCase(),
     description: shortcut.description.toLowerCase(),
     descriptionTokens: uniqueTokens([cleanProse(shortcut.description)]),
+    context: shortcut.context.toLowerCase(),
+    contextTokens: uniqueTokens([shortcut.context]),
     categoryToken: normalizeToken(shortcut.category),
     categoryLabel: categoryLabel.toLowerCase(),
   };
@@ -203,6 +213,10 @@ function bestTokenScore(token: string, doc: SearchDoc): number {
 
   if (exact(doc.keywordTokens)) score = Math.max(score, 10);
   else if (doc.keywordTokens.some(startsWith)) score = Math.max(score, 6);
+
+  if (exact(doc.contextTokens)) score = Math.max(score, 9);
+  else if (doc.contextTokens.some(startsWith)) score = Math.max(score, 5);
+  else if (token.length > 1 && doc.context.includes(token)) score = Math.max(score, 2);
 
   if (exact(doc.keyTokens)) score = Math.max(score, 9);
   else if (doc.keyTokens.some(startsWith)) score = Math.max(score, 5);

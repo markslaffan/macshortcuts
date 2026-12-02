@@ -8,6 +8,7 @@ const make = (id: string): Shortcut => ({
   keys: ['⌘', id.toUpperCase()],
   category: 'common',
   description: id,
+  context: 'System-wide',
 });
 
 const [first, second, third] = [make('a'), make('b'), make('c')];

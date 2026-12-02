@@ -1,10 +1,14 @@
 import { browser } from 'wxt/browser';
-import type { Category, Shortcut, ShortcutData } from '../types';
+import type { Category, KeyboardLayout, Shortcut, ShortcutData } from '../types';
+import { isModifierKey, labelForKey } from './keyboard';
 import { pickRandomShortcut } from './random';
 import { createShortcutSearch } from './search';
-import { getLastRandomId, setLastRandomId } from './storage';
-
-const MODIFIERS = new Set(['⌘', '⇧', '⌥', '⌃', 'fn', '⇪']);
+import {
+  getKeyboardLayout,
+  getLastRandomId,
+  setKeyboardLayout,
+  setLastRandomId,
+} from './storage';
 
 interface MountOptions {
   mode: 'popup' | 'reference';
@@ -22,10 +26,12 @@ function element<K extends keyof HTMLElementTagNameMap>(
   return node;
 }
 
-function keycaps(keys: string[]): DocumentFragment {
+function keycaps(keys: string[], layout: KeyboardLayout): DocumentFragment {
   const fragment = document.createDocumentFragment();
   for (const key of keys) {
-    fragment.append(element('kbd', MODIFIERS.has(key) ? 'kbd kbd-mod' : 'kbd', key));
+    fragment.append(
+      element('kbd', isModifierKey(key) ? 'kbd kbd-mod' : 'kbd', labelForKey(key, layout)),
+    );
   }
   return fragment;
 }
@@ -54,6 +60,7 @@ export function mountApp(root: HTMLElement, data: ShortcutData, options: MountOp
   let results: Shortcut[] = [];
   let activeIndex = -1;
   let currentRandom: Shortcut | undefined;
+  let layout: KeyboardLayout = 'mac';
 
   root.innerHTML = `
     <div class="app ${options.mode}">
@@ -65,11 +72,17 @@ export function mountApp(root: HTMLElement, data: ShortcutData, options: MountOp
             <p>macOS ${data.meta.macOS} shortcuts</p>
           </div>
         </div>
-        ${
-          options.mode === 'popup'
-            ? '<button class="expand-btn" type="button" title="Open the full reference in a new tab">Expand ⤢</button>'
-            : ''
-        }
+        <div class="header-actions">
+          <div class="keyboard-toggle" role="group" aria-label="Keyboard label style">
+            <button class="layout-btn" type="button" data-layout="mac" title="Show Mac key labels">Mac</button>
+            <button class="layout-btn" type="button" data-layout="windows" title="Show Windows keyboard labels">Windows</button>
+          </div>
+          ${
+            options.mode === 'popup'
+              ? '<button class="expand-btn" type="button" title="Open the full reference in a new tab">Expand ⤢</button>'
+              : ''
+          }
+        </div>
       </header>
 
       <section class="random-card" id="random-card" aria-live="polite">
@@ -132,7 +145,7 @@ export function mountApp(root: HTMLElement, data: ShortcutData, options: MountOp
 
   function renderRandom(): void {
     if (!currentRandom) return;
-    randomKeys.replaceChildren(keycaps(currentRandom.keys));
+    randomKeys.replaceChildren(keycaps(currentRandom.keys, layout));
     randomAction.replaceChildren(
       document.createTextNode(currentRandom.action),
       ...(currentRandom.since
@@ -140,7 +153,10 @@ export function mountApp(root: HTMLElement, data: ShortcutData, options: MountOp
         : []),
     );
     randomAction.classList.toggle('with-badge', Boolean(currentRandom.since));
-    randomDesc.textContent = currentRandom.description;
+    randomDesc.replaceChildren(
+      element('span', 'context-label', `${currentRandom.context} · `),
+      document.createTextNode(currentRandom.description),
+    );
   }
 
   async function chooseRandom(previousId?: string): Promise<void> {
@@ -159,8 +175,8 @@ export function mountApp(root: HTMLElement, data: ShortcutData, options: MountOp
     row.setAttribute('aria-selected', 'false');
 
     const keys = element('div', 'result-keys');
-    keys.append(keycaps(shortcut.keys));
-    if (shortcut.also) keys.append(element('span', 'also', shortcut.also));
+    keys.append(keycaps(shortcut.keys, layout));
+    if (shortcut.also) keys.append(element('span', 'also', labelForKey(shortcut.also, layout)));
 
     const copy = element('div', 'result-copy');
     const action = element('div', 'result-action', shortcut.action);
@@ -168,7 +184,11 @@ export function mountApp(root: HTMLElement, data: ShortcutData, options: MountOp
       action.classList.add('with-badge');
       action.append(element('span', 'badge', `macOS ${shortcut.since}`));
     }
-    const description = element('div', 'result-desc', shortcut.description);
+    const description = element('div', 'result-desc');
+    description.append(
+      element('span', 'context-label', `${shortcut.context} · `),
+      document.createTextNode(shortcut.description),
+    );
     copy.append(action, description);
 
     row.append(keys, copy, element('span', 'copy-icon', '⧉'));
@@ -193,7 +213,7 @@ export function mountApp(root: HTMLElement, data: ShortcutData, options: MountOp
     clear.hidden = query.length === 0;
     meta.textContent = query
       ? `${matched.length} result${matched.length === 1 ? '' : 's'} for “${query}”`
-      : `${matched.length} shortcut${matched.length === 1 ? '' : 's'}`;
+      : '';
 
     resultsEl.replaceChildren();
     if (matched.length === 0) {
@@ -242,8 +262,16 @@ export function mountApp(root: HTMLElement, data: ShortcutData, options: MountOp
     });
   }
 
+  function updateLayoutButtons(): void {
+    root.querySelectorAll<HTMLButtonElement>('.layout-btn').forEach((button) => {
+      const active = button.dataset.layout === layout;
+      button.classList.toggle('is-active', active);
+      button.setAttribute('aria-pressed', String(active));
+    });
+  }
+
   async function copyShortcut(shortcut: Shortcut): Promise<void> {
-    const text = shortcut.keys.join(' ');
+    const text = shortcut.keys.map((key) => labelForKey(key, layout)).join(' ');
     await copyText(text);
     showToast(`Copied ${text}`);
   }
@@ -259,6 +287,15 @@ export function mountApp(root: HTMLElement, data: ShortcutData, options: MountOp
     category = chip.dataset.category as Category | 'all';
     updateChips();
     renderResults();
+  });
+  root.querySelector<HTMLElement>('.keyboard-toggle')?.addEventListener('click', (event) => {
+    const button = (event.target as HTMLElement).closest<HTMLButtonElement>('.layout-btn');
+    if (!button?.dataset.layout) return;
+    layout = button.dataset.layout as KeyboardLayout;
+    updateLayoutButtons();
+    renderRandom();
+    renderResults();
+    void setKeyboardLayout(layout);
   });
   resultsEl.addEventListener('click', (event) => {
     const row = (event.target as HTMLElement).closest<HTMLElement>('.result');
@@ -312,8 +349,16 @@ export function mountApp(root: HTMLElement, data: ShortcutData, options: MountOp
   });
 
   renderChips();
+  updateLayoutButtons();
   renderResults();
   void (async () => {
+    try {
+      layout = await getKeyboardLayout();
+    } catch {
+      layout = 'mac';
+    }
+    updateLayoutButtons();
+    renderResults();
     const previousId = await getLastRandomId();
     await chooseRandom(previousId);
   })();

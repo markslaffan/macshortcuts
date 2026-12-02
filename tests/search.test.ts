@@ -16,6 +16,7 @@ const data: ShortcutData = {
       keys: ['⌘', 'C'],
       category: 'common',
       description: 'Copy the selection to the Clipboard.',
+      context: 'System-wide',
       keywords: ['duplicate', 'clipboard'],
     },
     {
@@ -24,6 +25,7 @@ const data: ShortcutData = {
       keys: ['⇧', '⌘', '3'],
       category: 'common',
       description: 'Capture the entire screen.',
+      context: 'Screenshots',
       keywords: ['capture', 'image'],
       since: '27',
     },
@@ -33,6 +35,7 @@ const data: ShortcutData = {
       keys: ['⌘', 'I'],
       category: 'finder',
       description: 'Show information about the selected file.',
+      context: 'Finder',
     },
   ],
 };
@@ -118,10 +121,17 @@ describe('curated dataset search', () => {
     expect(fullIds('smart quote')).toContain('left-double-quote');
   });
 
-  it('includes source metadata and the symbols category', () => {
+  it('uses context to narrow app-specific matches', () => {
+    expect(fullIds('finder select')).toContain('open-selected');
+    expect(fullIds('text fields select')).toContain('select-word-right');
+    expect(fullIds('system-wide copy')).toContain('copy');
+  });
+
+  it('includes source and context metadata for every shortcut', () => {
     expect(fullData.categories).toContainEqual({ id: 'symbols', label: 'Symbols & Punctuation' });
     for (const shortcut of fullData.shortcuts) {
       expect(shortcut.sources?.length).toBeGreaterThan(0);
+      expect(shortcut.context).toBeTruthy();
     }
   });
 });
