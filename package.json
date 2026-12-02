@@ -1,6 +1,6 @@
 {
   "name": "mac-keys",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "private": true,
   "type": "module",
   "description": "Searchable macOS 27 keyboard shortcut reference browser extension for Chrome and Firefox",

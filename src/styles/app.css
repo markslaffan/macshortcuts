@@ -232,6 +232,12 @@ body:has(.app.reference) {
   -webkit-box-orient: vertical;
 }
 
+.random-card:hover .random-desc {
+  display: block;
+  overflow: visible;
+  -webkit-line-clamp: unset;
+}
+
 .reroll-btn {
   flex: 0 0 auto;
   width: 28px;
@@ -469,6 +475,11 @@ body:has(.app.reference) {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+.result:hover .result-desc {
+  overflow: visible;
+  white-space: normal;
 }
 
 .context-label {
