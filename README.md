@@ -109,6 +109,7 @@ To update for a future macOS release, edit the JSON, adjust `meta.macOS` and ver
 - `storage` — remembers the last random shortcut so it isn't shown twice in a row, plus the Mac/Windows keyboard-label preference.
 - `clipboardWrite` — copies a shortcut when you click a result or press Enter.
 - No host permissions, analytics, remote scripts, or data collection. Firefox's `data_collection_permissions.required` is set to `["none"]`.
+- The hosted privacy policy is at <https://markslaffan.github.io/macshortcuts/privacy.html>; its source is [`docs/privacy.html`](docs/privacy.html).
 
 ## Attribution
 

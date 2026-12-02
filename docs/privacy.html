@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Privacy policy for Mac Keys, the offline macOS 27 keyboard shortcut reference extension."
+    />
+    <title>Mac Keys Privacy Policy</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f6f7f9;
+        --panel: #ffffff;
+        --text: #1d1f23;
+        --muted: #5f6672;
+        --border: #d9dde3;
+        --accent: #0a66c2;
+        --accent-soft: #e9f1fb;
+        --shadow: 0 18px 50px rgba(20, 29, 43, 0.08);
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #15171b;
+          --panel: #1d2026;
+          --text: #f2f4f7;
+          --muted: #a8b0bc;
+          --border: #333842;
+          --accent: #78b7ff;
+          --accent-soft: #1d2b3d;
+          --shadow: 0 18px 50px rgba(0, 0, 0, 0.25);
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        padding: 48px 20px;
+        background: var(--bg);
+        color: var(--text);
+        font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 42px 46px;
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        background: var(--panel);
+        box-shadow: var(--shadow);
+      }
+
+      .eyebrow {
+        margin: 0 0 8px;
+        color: var(--accent);
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(30px, 5vw, 42px);
+        line-height: 1.1;
+        letter-spacing: -0.03em;
+      }
+
+      .updated {
+        margin: 14px 0 0;
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      .summary {
+        margin: 28px 0;
+        padding: 18px 20px;
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        background: var(--accent-soft);
+      }
+
+      h2 {
+        margin: 34px 0 10px;
+        font-size: 20px;
+        line-height: 1.25;
+        letter-spacing: -0.01em;
+      }
+
+      p,
+      ul {
+        margin: 10px 0;
+      }
+
+      ul {
+        padding-left: 24px;
+      }
+
+      li + li {
+        margin-top: 6px;
+      }
+
+      code {
+        padding: 1px 5px;
+        border: 1px solid var(--border);
+        border-radius: 5px;
+        background: var(--bg);
+        font-size: 0.9em;
+      }
+
+      a {
+        color: var(--accent);
+        text-underline-offset: 2px;
+      }
+
+      footer {
+        margin-top: 40px;
+        padding-top: 20px;
+        border-top: 1px solid var(--border);
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      @media (max-width: 640px) {
+        body {
+          padding: 20px 12px;
+        }
+
+        main {
+          padding: 28px 22px;
+          border-radius: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">Mac Keys</p>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Effective date: 2 December 2026</p>
+
+      <p class="summary">
+        Mac Keys is an offline keyboard shortcut reference. It does not collect, transmit, sell,
+        or share personal information, browsing history, website content, clipboard contents, or
+        analytics. Two small preferences are stored locally on your device.
+      </p>
+
+      <h2>What Mac Keys stores</h2>
+      <p>Mac Keys uses the browser's extension storage to remember two preferences:</p>
+      <ul>
+        <li>
+          The ID of the last random shortcut shown, so the same shortcut is not shown twice in a
+          row.
+        </li>
+        <li>The selected Mac or Windows key-label style.</li>
+      </ul>
+      <p>
+        These values stay in <code>chrome.storage.local</code> on your device. They are not sent to
+        the developer or to any third party. Uninstalling the extension or clearing its extension
+        storage removes them.
+      </p>
+
+      <h2>What Mac Keys does not collect</h2>
+      <p>Mac Keys does not collect or transmit:</p>
+      <ul>
+        <li>Personally identifiable information</li>
+        <li>Browsing history or the pages you visit</li>
+        <li>Website content or form data</li>
+        <li>Clipboard contents</li>
+        <li>Location data</li>
+        <li>Health, financial, or authentication information</li>
+        <li>Analytics, advertising identifiers, or telemetry</li>
+      </ul>
+      <p>
+        The extension has no host permissions, content scripts, background service worker, or
+        network requests. It does not use cookies, advertising, tracking pixels, or user accounts.
+      </p>
+
+      <h2>Clipboard</h2>
+      <p>
+        When you click a shortcut or press Enter, Mac Keys writes that shortcut's key combination
+        to your clipboard so you can paste it into another application. Mac Keys does not read,
+        collect, or transmit clipboard contents.
+      </p>
+
+      <h2>Network activity and remote code</h2>
+      <p>
+        Mac Keys works entirely offline. All HTML, CSS, JavaScript, icons, and shortcut data are
+        packaged inside the extension. It does not load remote scripts or make network requests.
+      </p>
+      <p>
+        The interface includes a link to Apple's public keyboard-shortcut reference. Opening that
+        link is a user-initiated navigation to Apple's website, and Apple's own privacy policy
+        applies to that site.
+      </p>
+
+      <h2>Third parties</h2>
+      <p>
+        Mac Keys does not share data with third parties. No third-party analytics, advertising,
+        tracking, or data-broker services are used.
+      </p>
+
+      <h2>Limited Use</h2>
+      <p>
+        Mac Keys uses any locally stored information only to provide its single purpose: displaying
+        and copying macOS keyboard shortcuts. It does not sell, share, or use that information for
+        advertising, profiling, creditworthiness, or purposes unrelated to the extension. This is
+        consistent with the Chrome Web Store User Data Policy, including the Limited Use
+        requirements.
+      </p>
+
+      <h2>Changes to this policy</h2>
+      <p>
+        If this policy changes, the updated version will be published at this URL with a new
+        effective date.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        For privacy questions, open an issue at
+        <a href="https://github.com/markslaffan/macshortcuts/issues" rel="noreferrer">
+          github.com/markslaffan/macshortcuts/issues</a
+        >.
+      </p>
+
+      <footer>
+        <p>
+          Mac Keys is not affiliated with or endorsed by Apple. Mac, macOS, and related names are
+          trademarks of Apple Inc.
+        </p>
+        <p>
+          <a href="https://github.com/markslaffan/macshortcuts" rel="noreferrer">
+            View the Mac Keys source on GitHub</a
+          >.
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>
