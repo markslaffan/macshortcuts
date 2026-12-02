@@ -8,7 +8,7 @@ export default defineConfig({
     short_name: 'Mac Keys',
     description:
       'Search macOS 27 keyboard shortcuts instantly, with a random shortcut every time you open the popup.',
-    version: '1.1.1',
+    version: '1.1.2',
     permissions: ['storage', 'clipboardWrite'],
     icons: {
       16: 'icons/icon-16.png',

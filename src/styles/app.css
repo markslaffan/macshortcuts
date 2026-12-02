@@ -98,6 +98,17 @@ body:has(.app.reference) {
   background: var(--solid);
 }
 
+.keyboard-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4px 0 5px;
+  color: var(--text);
+  font-size: 20px;
+  line-height: 1;
+  user-select: none;
+}
+
 .layout-btn {
   border: 0;
   border-radius: 6px;

@@ -73,7 +73,8 @@ export function mountApp(root: HTMLElement, data: ShortcutData, options: MountOp
           </div>
         </div>
         <div class="header-actions">
-          <div class="keyboard-toggle" role="group" aria-label="Keyboard label style">
+          <div class="keyboard-toggle" role="group" aria-label="Keyboard label style" title="Keyboard label style">
+            <span class="keyboard-icon" aria-hidden="true">⌨</span>
             <button class="layout-btn" type="button" data-layout="mac" title="Show Mac key labels">Mac</button>
             <button class="layout-btn" type="button" data-layout="windows" title="Show Windows keyboard labels">Windows</button>
           </div>
