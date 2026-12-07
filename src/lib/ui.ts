@@ -63,13 +63,13 @@ export function mountApp(root: HTMLElement, data: ShortcutData, options: MountOp
   let layout: KeyboardLayout = 'mac';
 
   root.innerHTML = `
-    <div class="app ${options.mode}">
+    <div class="app">
       <header class="app-header">
         <div class="brand">
           <span class="brand-mark" aria-hidden="true">⌘</span>
           <div>
             <h1>Mac Keys</h1>
-            <p>macOS ${data.meta.macOS} shortcuts</p>
+            <p id="app-subtitle"></p>
           </div>
         </div>
         <div class="header-actions">
@@ -78,11 +78,6 @@ export function mountApp(root: HTMLElement, data: ShortcutData, options: MountOp
             <button class="layout-btn" type="button" data-layout="mac" title="Show Mac key labels">Mac</button>
             <button class="layout-btn" type="button" data-layout="windows" title="Show Windows keyboard labels">Windows</button>
           </div>
-          ${
-            options.mode === 'popup'
-              ? '<button class="expand-btn" type="button" title="Open the full reference in a new tab">Expand ⤢</button>'
-              : ''
-          }
         </div>
       </header>
 
@@ -109,12 +104,31 @@ export function mountApp(root: HTMLElement, data: ShortcutData, options: MountOp
       <div class="result-meta" id="result-meta"></div>
       <div class="results" id="results" role="listbox" aria-label="Shortcuts"></div>
       <footer class="app-footer">
-        <span>${data.shortcuts.length} shortcuts · macOS ${data.meta.macOS}</span>
-        <a href="${data.meta.source}" target="_blank" rel="noreferrer">Apple reference ↗</a>
+        <span id="app-footer-count"></span>
+        <a id="app-footer-link" target="_blank" rel="noreferrer">Apple reference ↗</a>
       </footer>
       <div class="toast" id="toast" role="status"></div>
     </div>
   `;
+
+  const app = root.querySelector<HTMLElement>('.app');
+  const subtitle = root.querySelector<HTMLElement>('#app-subtitle');
+  const headerActions = root.querySelector<HTMLElement>('.header-actions');
+  const footerCount = root.querySelector<HTMLElement>('#app-footer-count');
+  const footerLink = root.querySelector<HTMLAnchorElement>('#app-footer-link');
+  if (!app || !subtitle || !headerActions || !footerCount || !footerLink) {
+    throw new Error('App shell failed to render');
+  }
+  app.classList.add(options.mode);
+  subtitle.textContent = `macOS ${data.meta.macOS} shortcuts`;
+  footerCount.textContent = `${data.shortcuts.length} shortcuts · macOS ${data.meta.macOS}`;
+  footerLink.href = data.meta.source;
+  if (options.mode === 'popup') {
+    const expand = element('button', 'expand-btn', 'Expand ⤢');
+    expand.type = 'button';
+    expand.title = 'Open the full reference in a new tab';
+    headerActions.append(expand);
+  }
 
   const byId = <T extends HTMLElement>(id: string): T => {
     const node = root.querySelector<T>(`#${id}`);
